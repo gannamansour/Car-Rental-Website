@@ -1,0 +1,72 @@
+/* General Reset */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(120deg, #ff7eb3, #ff758c, #ff6a65, #6a11cb);
+    background-size: 400% 400%;
+    animation: gradientFlow 10s infinite;
+}
+
+/* Gradient Animation */
+@keyframes gradientFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Container Styling */
+.container {
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.4);
+    padding: 20px 40px;
+    border-radius: 15px;
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent box */
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+    transform: perspective(800px) rotateX(15deg);
+}
+
+/* Header Styling */
+.container h1 {
+    font-size: 2.8rem;
+    margin-bottom: 30px;
+    animation: textPop 1s ease-out;
+}
+
+/* Button Styling */
+.container button {
+    margin: 10px;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    color: #ffffff;
+    background: linear-gradient(135deg, #ff758c, #6a11cb);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    text-transform: uppercase;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: float 4s infinite ease-in-out;
+}
+
+/* Button Hover Effect */
+.container button:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Animations */
+@keyframes textPop {
+    0% { transform: scale(0.8); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
